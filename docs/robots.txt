@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://musaaedco.github.io/sfhh-leak-detection-msaad/sitemap.xml
