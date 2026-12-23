@@ -1,0 +1,37 @@
+{
+  "topic": "صفحة كشف التسربات في مساعد",
+  "slug": "sfhh-leak-detection-msaad",
+  "topics": [
+    "home-services",
+    "water-leak-detection",
+    "riyadh",
+    "saudi-arabia",
+    "rtl",
+    "chimney-cleaning",
+    "uae",
+    "static-site",
+    "kitchen-design",
+    "water-calculator",
+    "home-maintenance",
+    "dubai",
+    "insulation",
+    "maintenance-checklist",
+    "ac-maintenance"
+  ],
+  "sections": [
+    "صفحة كشف التسربات في مساعد",
+    "آليات التشخيص المتقدمة لخدمات كشف التسربات",
+    "جدول مقارنة طرق التشخيص ومعايير التدخل",
+    "خطوات تنفيذ فحص تسربات المياه الاحترافي",
+    "التحديات المحلية وأخطاء الإصلاح الشائعة",
+    "أسئلة متكررة حول كشف التسربات",
+    "ما هي العلامات المبكرة التي تستوجب فحص تسرب المياه؟",
+    "هل يؤدي فحص التسرب دائماً إلى التكسير؟"
+  ],
+  "referenceUrl": "https://musaaed.com/sa/water-leak-detection/",
+  "files": [
+    "README.md",
+    "CHECKLIST.md",
+    "resources.json"
+  ]
+}
